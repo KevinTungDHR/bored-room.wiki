@@ -5,11 +5,10 @@
 *  Backend - Build User Auth Backend - Peter/Kevin
 *  Frontend - Session signup/login - Sean
 
-
 ## Day 2 ## 
 *  Backend - User Profiles model/routes - Peter
 *  Frontend - Basic splash page and profile page - Sean
-*  Backend - Game Logic for first game - Kevin
+
 
 ## Day 3 ## 
 *  
