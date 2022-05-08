@@ -1,4 +1,4 @@
-**Sean O'dea, Peter Kim and Kevin Tung**
+**Sean O'Dea, Peter Kim and Kevin Tung**
 
 ## Day 1 (May 8th) ##
 
